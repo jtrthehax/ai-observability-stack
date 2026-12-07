@@ -2,7 +2,7 @@
 
 # AI Observability Stack — Middleware Spec v0.2  
 **Author:** Joel Robinson  
-**Status:** Draft  
+**Status:** Published  
 **Related specs:** SDE v1.0, DSR/SLS v0.2, Unified Model v1.2
 
 ### Overview  
